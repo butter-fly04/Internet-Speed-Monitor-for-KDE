@@ -1,0 +1,23 @@
+{
+    "KPackageStructure": "Plasma/Applet",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Butter-fly04",
+                "Email": "noreply@Butter-fly04.com"
+            }
+        ],
+        "Category": "System Information",
+        "Description": "Shows real-time upload/download speed and data usage since midnight in the panel, inspired by the GNOME 'Internet Speed Monitor' extension.",
+        "Icon": "network-wired",
+        "Id": "org.kde.plasma.internetspeedmonitor",
+        "License": "GPL-3.0-or-later",
+        "Name": "Internet Speed Monitor",
+        "Version": "1.1.0",
+        "Website": "https://github.com/rishuinfinity/InternetSpeedMonitor"
+    },
+    "ServiceTypes": [
+        "Plasma/Applet"
+    ],
+    "X-Plasma-API-Minimum-Version": "6.0"
+}
