@@ -7,6 +7,10 @@ popup.
 Inspired by the GNOME Shell extension
 [InternetSpeedMonitor](https://github.com/rishuinfinity/InternetSpeedMonitor).
 
+<p align="center">
+  <img src="docs/images/popup.png" alt="Internet Speed Monitor popup showing download and upload speed, downloaded, uploaded and total data usage since midnight, and the Reset Data Usage button" width="380">
+</p>
+
 ## Features
 
 - Live download / upload speed (or a combined value) in the panel
