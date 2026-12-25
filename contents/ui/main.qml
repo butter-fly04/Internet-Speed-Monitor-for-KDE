@@ -116,9 +116,10 @@ PlasmoidItem {
             if (parts.length < 2) continue;
             const iface = parts[0].trim();
             // ignore loopback and virtual interfaces so numbers reflect real traffic
+            // (ifb* are traffic-shaping redirect devices; they mirror real interface traffic)
             if (iface === "lo" || iface.startsWith("docker") || iface.startsWith("veth") ||
                 iface.startsWith("br-") || iface.startsWith("virbr") || iface.startsWith("tun") ||
-                iface.startsWith("tap")) {
+                iface.startsWith("tap") || iface.startsWith("ifb")) {
                 continue;
             }
             const fields = parts[1].trim().split(/\s+/);
@@ -215,9 +216,6 @@ PlasmoidItem {
                 level: 2
                 text: "Internet Speed Monitor"
             }
-
-            // center the stats block vertically in whatever height the popup has
-            Item { Layout.fillHeight: true }
 
             GridLayout {
                 columns: 2
